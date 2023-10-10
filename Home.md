@@ -7,5 +7,4 @@
 
 ![image_2023-10-10_14-31-00](https://github.com/andrew551/MEE2024/assets/55510212/eff09bea-16f9-4bf6-96d7-47c4eae8e735)
 
-![image_2023-10-10_14-33-59](https://github.com/andrew551/MEE2024/assets/55510212/863f0257-4133-4b1c-afa3-55a2e7e96fe4)
 
